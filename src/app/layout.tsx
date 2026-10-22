@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     template: "%s | Azhar Plastics",
   },
   description:
-    "Azhar Plastics is the exclusive representative in Morocco and North Africa for world-leading manufacturers including Nexeo Plastics, Shibaura Machine, Otto Systems, Kiefel, Uniloy, and Strack Normalien. Providing raw materials, injection molding, blow molding, thermoforming, mold components, and PET technologies.",
+    "Azhar Plastics is the exclusive representative in Morocco and North Africa for world-leading manufacturers including Nexeo Plastics, Shibaura Machine, Otto Systems, Kiefel, and Strack Normalien. Providing raw materials, injection molding, blow molding, thermoforming, mold components, and PET technologies.",
   keywords: [
     "Azhar Plastics",
     "plastiques Maroc",
@@ -41,7 +41,6 @@ export const metadata: Metadata = {
     "Strack Normalien Maroc",
     "Otto Systems Morocco",
     "Kiefel Morocco",
-    "Uniloy Morocco",
     "matières premières plastiques",
     "extrusion film soufflé",
     "thermoformage Maroc",
@@ -87,7 +86,7 @@ export const metadata: Metadata = {
     alternateLocale: ["fr_FR", "ar_MA", "de_DE"],
     title: "Azhar Plastics — Redefining Plastics Production in Morocco & North Africa",
     description:
-      "Exclusive representation for Nexeo Plastics, Shibaura Machine, Kiefel, Otto Systems, Uniloy & Strack Normalien. Premium plastics raw materials and advanced processing technologies.",
+      "Exclusive representation for Nexeo Plastics, Shibaura Machine, Kiefel, Otto Systems & Strack Normalien. Premium plastics raw materials and advanced processing technologies.",
     images: [
       {
         url: "/azhar-plastic.png",

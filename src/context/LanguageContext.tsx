@@ -58,7 +58,7 @@ const translations: Record<Language, any> = {
       { title: "Injection Molding & Tooling", desc: "Injection molding machines from Shibaura Machine (Japan) and standard mold components from Strack Normalien (Germany).", items: ["Injection Molding Machines", "Mold Standard Components", "Hot Runner & Tooling Parts", "Process Automation"] },
       { title: "PET Preform & Closures", desc: "Complete PET bottling solutions with Otto Systems (Switzerland) for preform and closure manufacturing.", items: ["Preform Injection Molding", "Closure Manufacturing", "Quality Control Systems", "Material Optimization"] },
       { title: "Thermoforming & Packaging", desc: "Industrial thermoforming systems from Kiefel (Germany) for food and industrial packaging.", items: ["Food Packaging Lines", "Medical Packaging", "Cups & Containers", "Automation Integration"] },
-      { title: "Blow Molding Systems", desc: "Extrusion and injection blow molding technology from Uniloy (USA/Italy) for containers and industrial parts.", items: ["Extrusion Blow Molding", "Injection Blow Molding", "Industrial Containers", "Custom Solutions"] },
+      { title: "Blow Molding Systems", desc: "Advanced extrusion and injection blow molding technology for containers and industrial parts.", items: ["Extrusion Blow Molding", "Injection Blow Molding", "Industrial Containers", "Custom Solutions"] },
       { title: "Technical Consulting", desc: "Project planning, material selection, process optimization, and operator training for complete production setup.", items: ["Feasibility Studies", "Material Selection", "Process Engineering", "Training & Support"] },
     ],
     partners: [
@@ -66,7 +66,6 @@ const translations: Record<Language, any> = {
       { name: "Shibaura Machine", flag: "🇯🇵", country: "Japan", desc: "Japanese leader in injection molding machines and industrial machinery, combining precision engineering with proven reliability.", logo: "/partenaires/shibaura-machine.svg", url: "https://shibaura-machine.eu/" },
       { name: "Otto Systems", flag: "🇨🇭", country: "Switzerland", desc: "Precision engineering for PET preform and closure manufacturing, delivering Swiss quality and reliability.", logo: "/partenaires/otto.png", url: "https://www.otto-systems.com/" },
       { name: "Kiefel", flag: "🇩🇪", country: "Germany", desc: "Advanced thermoforming technology for packaging applications, with industry-leading automation and efficiency.", logo: "/partenaires/kiefel.png", url: "https://www.kiefel.com/en" },
-      { name: "Uniloy", flag: "🇺🇸🇮🇹", country: "USA / Italy", desc: "Complete blow molding solutions for containers and industrial parts, combining American innovation with Italian craftsmanship.", logo: "/partenaires/uniloy.png", url: "https://www.uniloy.com/" },
       { name: "Strack Normalien", flag: "🇩🇪", country: "Germany", desc: "German specialist in standard mold components and normalien for injection molds and tooling, with a catalogue of over 60,000 precision parts.", logo: "/partenaires/strack.png", url: "https://www.strack.de/" },
     ],
     features: [
@@ -135,7 +134,7 @@ const translations: Record<Language, any> = {
       { title: "Injection & Outillage", desc: "Presses à injecter de Shibaura Machine (Japon) et éléments normalisés de moules de Strack Normalien (Allemagne).", items: ["Presses à injecter", "Éléments normalisés de moules", "Canaux chauds et pièces d'outillage", "Automatisation des processus"] },
       { title: "Préformes PET et Bouchons", desc: "Solutions complètes d'embouteillage PET avec Otto Systems (Suisse).", items: ["Moulage par injection de préformes", "Fabrication de bouchons", "Systèmes de contrôle qualité", "Optimisation des matériaux"] },
       { title: "Thermoformage et Emballage", desc: "Systèmes de thermoformage industriel de Kiefel (Allemagne) pour l'emballage alimentaire et industriel.", items: ["Lignes d'emballage alimentaire", "Emballage médical", "Gobelets et conteneurs", "Intégration de l'automatisation"] },
-      { title: "Systèmes de moulage par soufflage", desc: "Technologie de moulage par extrusion et injection-soufflage d'Uniloy pour conteneurs.", items: ["Extrusion-soufflage", "Injection-soufflage", "Conteneurs industriels", "Solutions personnalisées"] },
+      { title: "Systèmes de moulage par soufflage", desc: "Technologie avancée de moulage par extrusion et injection-soufflage pour conteneurs.", items: ["Extrusion-soufflage", "Injection-soufflage", "Conteneurs industriels", "Solutions personnalisées"] },
       { title: "Consultation Technique", desc: "Planification, sélection des matériaux, optimisation des processus et formation.", items: ["Études de faisabilité", "Sélection des matériaux", "Ingénierie des processus", "Formation & Support"] },
     ],
     partners: [
@@ -143,7 +142,6 @@ const translations: Record<Language, any> = {
       { name: "Shibaura Machine", flag: "🇯🇵", country: "Japon", desc: "Leader japonais des presses à injecter et des machines industrielles, alliant précision d'ingénierie et fiabilité éprouvée.", logo: "/partenaires/shibaura-machine.svg", url: "https://shibaura-machine.eu/" },
       { name: "Otto Systems", flag: "🇨🇭", country: "Suisse", desc: "Ingénierie de précision pour la fabrication de préformes PET et de bouchons (qualité suisse).", logo: "/partenaires/otto.png", url: "https://www.otto-systems.com/" },
       { name: "Kiefel", flag: "🇩🇪", country: "Allemagne", desc: "Technologie de thermoformage avancée pour les applications d'emballage, avec une automatisation de pointe.", logo: "/partenaires/kiefel.png", url: "https://www.kiefel.com/en" },
-      { name: "Uniloy", flag: "🇺🇸🇮🇹", country: "USA / Italie", desc: "Solutions complètes de moulage par soufflage combinant l'innovation américaine et le savoir-faire italien.", logo: "/partenaires/uniloy.png", url: "https://www.uniloy.com/" },
       { name: "Strack Normalien", flag: "🇩🇪", country: "Allemagne", desc: "Spécialiste allemand des éléments normalisés pour moules d'injection et outillages, avec plus de 60 000 pièces de précision au catalogue.", logo: "/partenaires/strack.png", url: "https://www.strack.de/" },
     ],
     features: [
@@ -212,7 +210,7 @@ const translations: Record<Language, any> = {
       { title: "Spritzguss & Werkzeugbau", desc: "Spritzgießmaschinen von Shibaura Machine (Japan) und Normalien von Strack Normalien (Deutschland).", items: ["Spritzgießmaschinen", "Normalien für Formen", "Heißkanal- und Werkzeugteile", "Prozessautomatisierung"] },
       { title: "PET-Preforms & Verschlüsse", desc: "Komplette PET-Abfülllösungen mit Otto Systems (Schweiz) für die Preform- und Verschlussherstellung.", items: ["Preform-Spritzguss", "Verschlussherstellung", "Qualitätskontrollsysteme", "Materialoptimierung"] },
       { title: "Thermoformen & Verpackung", desc: "Industrielle Thermoformsysteme von Kiefel (Deutschland) für Lebensmittel- und Industrieverpackungen.", items: ["Lebensmittelverpackungslinien", "Medizinische Verpackungen", "Becher & Behälter", "Automatisierungsintegration"] },
-      { title: "Blasform-Systeme", desc: "Extrusions- und Spritzblasformtechnik von Uniloy (USA/Italien) für Behälter.", items: ["Extrusionsblasformen", "Spritzblasformen", "Industriebehälter", "Maßgeschneiderte Lösungen"] },
+      { title: "Blasform-Systeme", desc: "Fortschrittliche Extrusions- und Spritzblasformtechnik für Behälter.", items: ["Extrusionsblasformen", "Spritzblasformen", "Industriebehälter", "Maßgeschneiderte Lösungen"] },
       { title: "Technische Beratung", desc: "Projektplanung, Materialauswahl, Prozessoptimierung und Bedienerschulung.", items: ["Machbarkeitsstudien", "Materialauswahl", "Prozesstechnik", "Schulung & Support"] },
     ],
     partners: [
@@ -220,7 +218,6 @@ const translations: Record<Language, any> = {
       { name: "Shibaura Machine", flag: "🇯🇵", country: "Japan", desc: "Japanischer Marktführer für Spritzgießmaschinen und Industriemaschinen — Präzisionstechnik mit bewährter Zuverlässigkeit.", logo: "/partenaires/shibaura-machine.svg", url: "https://shibaura-machine.eu/" },
       { name: "Otto Systems", flag: "🇨🇭", country: "Schweiz", desc: "Präzisionstechnik für PET-Preforms und Verschlüsse, die Schweizer Qualität liefert.", logo: "/partenaires/otto.png", url: "https://www.otto-systems.com/" },
       { name: "Kiefel", flag: "🇩🇪", country: "Deutschland", desc: "Fortschrittliche Thermoformtechnologie für Verpackungsanwendungen mit branchenführender Automatisierung.", logo: "/partenaires/kiefel.png", url: "https://www.kiefel.com/en" },
-      { name: "Uniloy", flag: "🇺🇸🇮🇹", country: "USA / Italien", desc: "Komplette Blasformlösungen für Behälter, die amerikanische Innovation mit italienischer Handwerkskunst verbinden.", logo: "/partenaires/uniloy.png", url: "https://www.uniloy.com/" },
       { name: "Strack Normalien", flag: "🇩🇪", country: "Deutschland", desc: "Deutscher Spezialist für Normalien und Formenbau-Komponenten mit über 60.000 Präzisionsteilen im Katalog.", logo: "/partenaires/strack.png", url: "https://www.strack.de/" },
     ],
     features: [
@@ -289,7 +286,7 @@ const translations: Record<Language, any> = {
       { title: "الحقن والعدد", desc: "آلات الحقن من Shibaura Machine (اليابان) والمكونات القياسية للقوالب من Strack Normalien (ألمانيا).", items: ["آلات الحقن", "مكونات القوالب القياسية", "القنوات الساخنة وقطع العدد", "أتمتة العمليات"] },
       { title: "قوالب التشكيل PET والأغطية", desc: "حلول متكاملة لتعبئة الـ PET مع Otto Systems (سويسرا) لتصنيع القوالب والأغطية.", items: ["القولبة بالحقن", "تصنيع الأغطية", "أنظمة مراقبة الجودة", "تحسين المواد"] },
       { title: "التشكيل الحراري والتغليف", desc: "أنظمة التشكيل الحراري الصناعية من Kiefel (ألمانيا) لتغليف المواد الغذائية والتغليف الصناعي.", items: ["خطوط تغليف المواد الغذائية", "التغليف الطبي", "الأكواب والحاويات", "تكامل الأتمتة"] },
-      { title: "أنظمة القولبة بالنفخ", desc: "تقنية القولبة بالبثق والنفخ من Uniloy (الولايات المتحدة / إيطاليا) للحاويات والأجزاء الصناعية.", items: ["القولبة بالبثق والنفخ", "القولبة بالحقن والنفخ", "الحاويات الصناعية", "حلول مخصصة"] },
+      { title: "أنظمة القولبة بالنفخ", desc: "تقنية متقدمة للقولبة بالبثق والنفخ للحاويات والأجزاء الصناعية.", items: ["القولبة بالبثق والنفخ", "القولبة بالحقن والنفخ", "الحاويات الصناعية", "حلول مخصصة"] },
       { title: "الاستشارات الفنية", desc: "تخطيط المشاريع، اختيار المواد، تحسين العمليات، وتدريب المشغلين لإعداد إنتاج متكامل.", items: ["دراسات الجدوى", "اختيار المواد", "هندسة العمليات", "التدريب والدعم"] },
     ],
     partners: [
@@ -297,7 +294,6 @@ const translations: Record<Language, any> = {
       { name: "Shibaura Machine", flag: "🇯🇵", country: "اليابان", desc: "الشركة اليابانية الرائدة في آلات الحقن والمعدات الصناعية، تجمع بين دقة الهندسة والموثوقية المثبتة.", logo: "/partenaires/shibaura-machine.svg", url: "https://shibaura-machine.eu/" },
       { name: "Otto Systems", flag: "🇨🇭", country: "سويسرا", desc: "هندسة دقيقة لتصنيع قوالب الـ PET والأغطية، مما يوفر الجودة السويسرية والموثوقية.", logo: "/partenaires/otto.png", url: "https://www.otto-systems.com/" },
       { name: "Kiefel", flag: "🇩🇪", country: "ألمانيا", desc: "تقنية متقدمة للتشكيل الحراري لتطبيقات التغليف مع أتمتة رائدة في الصناعة.", logo: "/partenaires/kiefel.png", url: "https://www.kiefel.com/en" },
-      { name: "Uniloy", flag: "🇺🇸🇮🇹", country: "الولايات المتحدة / إيطاليا", desc: "حلول متكاملة للقولبة بالنفخ للحاويات، تجمع بين الابتكار الأمريكي والبراعة الإيطالية.", logo: "/partenaires/uniloy.png", url: "https://www.uniloy.com/" },
       { name: "Strack Normalien", flag: "🇩🇪", country: "ألمانيا", desc: "شركة ألمانية متخصصة في المكونات القياسية لقوالب الحقن والعدد، بكتالوج يضم أكثر من 60,000 قطعة دقيقة.", logo: "/partenaires/strack.png", url: "https://www.strack.de/" },
     ],
     features: [
