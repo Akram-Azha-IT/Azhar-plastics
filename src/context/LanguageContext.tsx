@@ -67,6 +67,9 @@ const translations: Record<Language, any> = {
       { name: "Otto Systems", flag: "🇨🇭", country: "Switzerland", desc: "Precision engineering for PET preform and closure manufacturing, delivering Swiss quality and reliability.", logo: "/partenaires/otto.png", url: "https://www.otto-systems.com/" },
       { name: "Kiefel", flag: "🇩🇪", country: "Germany", desc: "Advanced thermoforming technology for packaging applications, with industry-leading automation and efficiency.", logo: "/partenaires/kiefel.png", url: "https://www.kiefel.com/en" },
       { name: "Strack Normalien", flag: "🇩🇪", country: "Germany", desc: "German specialist in standard mold components and normalien for injection molds and tooling, with a catalogue of over 60,000 precision parts.", logo: "/partenaires/strack.png", url: "https://www.strack.de/" },
+      { name: "Reifenhäuser", flag: "🇩🇪", country: "Germany", desc: "World-leading manufacturer of extrusion lines and components for blown film, cast film, sheets, and nonwovens.", logo: "/partenaires/reifenhauser.png", url: "https://reifenhauser.com/en/" },
+      { name: "IMDvista", flag: "🇨🇭", country: "Switzerland", desc: "Swiss pioneer in high-speed vision inspection systems and automated quality control for plastic packaging, closures, and preforms.", logo: "/partenaires/imd.png", url: "https://www.imdvista.ch/" },
+      { name: "motan", flag: "🇩🇪", country: "Germany", desc: "Global specialist in peripheral equipment for raw material handling, including drying, dosing, mixing, and conveying systems.", logo: "/partenaires/motan.png", url: "https://www.motan.com/fr/" },
     ],
     features: [
       { icon: "/icons/badge.png", title: "Exclusive Representation", desc: "We represent only the world's most respected brands in plastics and packaging, bringing cutting-edge solutions to Morocco and North Africa." },
@@ -143,6 +146,9 @@ const translations: Record<Language, any> = {
       { name: "Otto Systems", flag: "🇨🇭", country: "Suisse", desc: "Ingénierie de précision pour la fabrication de préformes PET et de bouchons (qualité suisse).", logo: "/partenaires/otto.png", url: "https://www.otto-systems.com/" },
       { name: "Kiefel", flag: "🇩🇪", country: "Allemagne", desc: "Technologie de thermoformage avancée pour les applications d'emballage, avec une automatisation de pointe.", logo: "/partenaires/kiefel.png", url: "https://www.kiefel.com/en" },
       { name: "Strack Normalien", flag: "🇩🇪", country: "Allemagne", desc: "Spécialiste allemand des éléments normalisés pour moules d'injection et outillages, avec plus de 60 000 pièces de précision au catalogue.", logo: "/partenaires/strack.png", url: "https://www.strack.de/" },
+      { name: "Reifenhäuser", flag: "🇩🇪", country: "Allemagne", desc: "Leader mondial de la fabrication de lignes et composants d'extrusion pour films soufflés, films coulés, feuilles et non-tissés.", logo: "/partenaires/reifenhauser.png", url: "https://reifenhauser.com/en/" },
+      { name: "IMDvista", flag: "🇨🇭", country: "Suisse", desc: "Pionnier suisse des systèmes d'inspection par vision haute vitesse et du contrôle qualité automatisé pour emballages plastiques, bouchons et préformes.", logo: "/partenaires/imd.png", url: "https://www.imdvista.ch/" },
+      { name: "motan", flag: "🇩🇪", country: "Allemagne", desc: "Spécialiste mondial des équipements périphériques pour la gestion des matières premières : séchage, dosage, mélange et convoyage.", logo: "/partenaires/motan.png", url: "https://www.motan.com/fr/" },
     ],
     features: [
       { icon: "/icons/badge.png", title: "Représentation Exclusive", desc: "Nous représentons uniquement les marques les plus respectées, apportant des solutions de pointe au Maroc." },
@@ -219,6 +225,9 @@ const translations: Record<Language, any> = {
       { name: "Otto Systems", flag: "🇨🇭", country: "Schweiz", desc: "Präzisionstechnik für PET-Preforms und Verschlüsse, die Schweizer Qualität liefert.", logo: "/partenaires/otto.png", url: "https://www.otto-systems.com/" },
       { name: "Kiefel", flag: "🇩🇪", country: "Deutschland", desc: "Fortschrittliche Thermoformtechnologie für Verpackungsanwendungen mit branchenführender Automatisierung.", logo: "/partenaires/kiefel.png", url: "https://www.kiefel.com/en" },
       { name: "Strack Normalien", flag: "🇩🇪", country: "Deutschland", desc: "Deutscher Spezialist für Normalien und Formenbau-Komponenten mit über 60.000 Präzisionsteilen im Katalog.", logo: "/partenaires/strack.png", url: "https://www.strack.de/" },
+      { name: "Reifenhäuser", flag: "🇩🇪", country: "Deutschland", desc: "Weltweit führender Hersteller von Extrusionsanlagen und -komponenten für Blasfolien, Flachfolien, Platten und Vliesstoffe.", logo: "/partenaires/reifenhauser.png", url: "https://reifenhauser.com/en/" },
+      { name: "IMDvista", flag: "🇨🇭", country: "Schweiz", desc: "Schweizer Pionier für Hochgeschwindigkeits-Bildverarbeitungssysteme und automatisierte Qualitätskontrolle für Kunststoffverpackungen, Verschlüsse und Preforms.", logo: "/partenaires/imd.png", url: "https://www.imdvista.ch/" },
+      { name: "motan", flag: "🇩🇪", country: "Deutschland", desc: "Weltweiter Spezialist für Peripheriegeräte im Rohstoffhandling, einschließlich Trocknungs-, Dosier-, Misch- und Fördersystemen.", logo: "/partenaires/motan.png", url: "https://www.motan.com/fr/" },
     ],
     features: [
       { icon: "/icons/badge.png", title: "Exklusive Vertretung", desc: "Wir vertreten die angesehensten Marken für Kunststoffe und Verpackungen in Marokko." },
@@ -295,6 +304,9 @@ const translations: Record<Language, any> = {
       { name: "Otto Systems", flag: "🇨🇭", country: "سويسرا", desc: "هندسة دقيقة لتصنيع قوالب الـ PET والأغطية، مما يوفر الجودة السويسرية والموثوقية.", logo: "/partenaires/otto.png", url: "https://www.otto-systems.com/" },
       { name: "Kiefel", flag: "🇩🇪", country: "ألمانيا", desc: "تقنية متقدمة للتشكيل الحراري لتطبيقات التغليف مع أتمتة رائدة في الصناعة.", logo: "/partenaires/kiefel.png", url: "https://www.kiefel.com/en" },
       { name: "Strack Normalien", flag: "🇩🇪", country: "ألمانيا", desc: "شركة ألمانية متخصصة في المكونات القياسية لقوالب الحقن والعدد، بكتالوج يضم أكثر من 60,000 قطعة دقيقة.", logo: "/partenaires/strack.png", url: "https://www.strack.de/" },
+      { name: "Reifenhäuser", flag: "🇩🇪", country: "ألمانيا", desc: "الشركة الرائدة عالميًا في تصنيع خطوط البثق ومكوناتها للأفلام المنفوخة والمصبوبة والألواح والأقمشة غير المنسوجة.", logo: "/partenaires/reifenhauser.png", url: "https://reifenhauser.com/en/" },
+      { name: "IMDvista", flag: "🇨🇭", country: "سويسرا", desc: "رائدة سويسرية في أنظمة الفحص البصري عالي السرعة ومراقبة الجودة الآلية للتغليف البلاستيكي والأغطية والقوالب الأولية.", logo: "/partenaires/imd.png", url: "https://www.imdvista.ch/" },
+      { name: "motan", flag: "🇩🇪", country: "ألمانيا", desc: "متخصص عالمي في المعدات الطرفية لمعالجة المواد الخام، بما في ذلك أنظمة التجفيف والجرعات والخلط والنقل.", logo: "/partenaires/motan.png", url: "https://www.motan.com/fr/" },
     ],
     features: [
       { icon: "/icons/badge.png", title: "التمثيل الحصري", desc: "نحن نمثل فقط العلامات التجارية الأكثر احترامًا في البلاستيك والتغليف، مما يجلب حلولًا متطورة إلى المغرب." },
